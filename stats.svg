@@ -28,23 +28,23 @@
   <text x="20" y="30" class="title">⚡ Languages Used</text>
 
   <!-- Last updated -->
-  <text x="475" y="30" class="updated" text-anchor="end">Updated Dec 10, 2026</text>
+  <text x="475" y="30" class="updated" text-anchor="end">Updated Dec 11, 2026</text>
 
   <!-- Stacked bar background track -->
   <rect x="20" y="52" width="455" height="10" rx="5" fill="#21262d" />
 
   <!-- Stacked bar segments (clipped to rounded track) -->
   <g clip-path="url(#bar-clip)">
-    <rect x="20.00" y="52" width="138.49" height="10" fill="#b07219" />
-    <rect x="158.49" y="52" width="73.45" height="10" fill="#3178c6" />
-    <rect x="231.94" y="52" width="57.12" height="10" fill="#f1e05a" />
-    <rect x="289.05" y="52" width="49.17" height="10" fill="#563d7c" />
-    <rect x="338.22" y="52" width="44.43" height="10" fill="#F05138" />
-    <rect x="382.65" y="52" width="28.79" height="10" fill="#3572A5" />
-    <rect x="411.44" y="52" width="22.46" height="10" fill="#e34c26" />
-    <rect x="433.90" y="52" width="21.94" height="10" fill="#8b949e" />
-    <rect x="455.84" y="52" width="15.49" height="10" fill="#8b949e" />
-    <rect x="471.32" y="52" width="2.62" height="10" fill="#89e051" />
+    <rect x="20.00" y="52" width="138.06" height="10" fill="#b07219" />
+    <rect x="158.06" y="52" width="73.22" height="10" fill="#3178c6" />
+    <rect x="231.29" y="52" width="57.83" height="10" fill="#f1e05a" />
+    <rect x="289.11" y="52" width="49.20" height="10" fill="#563d7c" />
+    <rect x="338.32" y="52" width="44.29" height="10" fill="#F05138" />
+    <rect x="382.61" y="52" width="28.71" height="10" fill="#3572A5" />
+    <rect x="411.31" y="52" width="22.71" height="10" fill="#e34c26" />
+    <rect x="434.03" y="52" width="21.87" height="10" fill="#8b949e" />
+    <rect x="455.89" y="52" width="15.44" height="10" fill="#8b949e" />
+    <rect x="471.33" y="52" width="2.61" height="10" fill="#89e051" />
     <rect x="473.94" y="52" width="2.00" height="10" fill="#ff5a03" />
     <rect x="475.94" y="52" width="2.00" height="10" fill="#384d54" />
   </g>
@@ -54,17 +54,17 @@
     <g transform="translate(20, 76)">
       <circle cx="5" cy="5" r="5" fill="#b07219" />
       <text x="14" y="9" class="lang-name">Java</text>
-      <text x="14" y="9" class="lang-pct" dx="28.8">30.44%</text>
+      <text x="14" y="9" class="lang-pct" dx="28.8">30.34%</text>
     </g>
     <g transform="translate(171.66666666666666, 76)">
       <circle cx="5" cy="5" r="5" fill="#3178c6" />
       <text x="14" y="9" class="lang-name">TypeScript</text>
-      <text x="14" y="9" class="lang-pct" dx="72">16.14%</text>
+      <text x="14" y="9" class="lang-pct" dx="72">16.09%</text>
     </g>
     <g transform="translate(323.3333333333333, 76)">
       <circle cx="5" cy="5" r="5" fill="#f1e05a" />
       <text x="14" y="9" class="lang-name">JavaScript</text>
-      <text x="14" y="9" class="lang-pct" dx="72">12.55%</text>
+      <text x="14" y="9" class="lang-pct" dx="72">12.71%</text>
     </g>
     <g transform="translate(20, 98)">
       <circle cx="5" cy="5" r="5" fill="#563d7c" />
@@ -74,32 +74,32 @@
     <g transform="translate(171.66666666666666, 98)">
       <circle cx="5" cy="5" r="5" fill="#F05138" />
       <text x="14" y="9" class="lang-name">Swift</text>
-      <text x="14" y="9" class="lang-pct" dx="36">9.76%</text>
+      <text x="14" y="9" class="lang-pct" dx="36">9.73%</text>
     </g>
     <g transform="translate(323.3333333333333, 98)">
       <circle cx="5" cy="5" r="5" fill="#3572A5" />
       <text x="14" y="9" class="lang-name">Python</text>
-      <text x="14" y="9" class="lang-pct" dx="43.2">6.33%</text>
+      <text x="14" y="9" class="lang-pct" dx="43.2">6.31%</text>
     </g>
     <g transform="translate(20, 120)">
       <circle cx="5" cy="5" r="5" fill="#e34c26" />
       <text x="14" y="9" class="lang-name">HTML</text>
-      <text x="14" y="9" class="lang-pct" dx="28.8">4.94%</text>
+      <text x="14" y="9" class="lang-pct" dx="28.8">4.99%</text>
     </g>
     <g transform="translate(171.66666666666666, 120)">
       <circle cx="5" cy="5" r="5" fill="#8b949e" />
       <text x="14" y="9" class="lang-name">C#</text>
-      <text x="14" y="9" class="lang-pct" dx="14.4">4.82%</text>
+      <text x="14" y="9" class="lang-pct" dx="14.4">4.81%</text>
     </g>
     <g transform="translate(323.3333333333333, 120)">
       <circle cx="5" cy="5" r="5" fill="#8b949e" />
       <text x="14" y="9" class="lang-name">Objective-C</text>
-      <text x="14" y="9" class="lang-pct" dx="79.2">3.40%</text>
+      <text x="14" y="9" class="lang-pct" dx="79.2">3.39%</text>
     </g>
     <g transform="translate(20, 142)">
       <circle cx="5" cy="5" r="5" fill="#89e051" />
       <text x="14" y="9" class="lang-name">Shell</text>
-      <text x="14" y="9" class="lang-pct" dx="36">0.58%</text>
+      <text x="14" y="9" class="lang-pct" dx="36">0.57%</text>
     </g>
     <g transform="translate(171.66666666666666, 142)">
       <circle cx="5" cy="5" r="5" fill="#ff5a03" />
