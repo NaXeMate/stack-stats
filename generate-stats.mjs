@@ -132,19 +132,24 @@ async function fetchAllPages(initialUrl) {
 /** Fetch language bytes for a single repo. Returns {} on error (non-fatal). */
 async function fetchRepoLanguages(repoName) {
   const url = `https://api.github.com/repos/${GITHUB_USERNAME}/${repoName}/languages`;
-  const response = await fetch(url, { headers: BASE_HEADERS });
-
-  if (response.status === 404) {
-    console.warn(`  Skipping ${repoName}: 404`);
-    return {};
+  let response;
+  try {
+    response = await fetch(url, { headers: BASE_HEADERS });
+  } catch {
+    throw new Error('Could not fetch repository language data.');
   }
+
   if (!response.ok) {
-    console.warn(`  Skipping ${repoName}: HTTP ${response.status}`);
+    console.warn(`  Skipping a repository: HTTP ${response.status}`);
     return {};
   }
 
   checkRateLimit(response.headers);
-  return response.json();
+  try {
+    return await response.json();
+  } catch {
+    throw new Error('Invalid repository language data in GitHub API response.');
+  }
 }
 
 // ─── Core Logic ───────────────────────────────────────────────────────────────
@@ -164,15 +169,12 @@ async function aggregateLanguages(repos) {
   for (const repo of repos) {
     if (!INCLUDE_FORKS && repo.fork) continue;
 
-    process.stdout.write(`  ${repo.name}...\r`);
     const langData = await fetchRepoLanguages(repo.name);
 
     for (const [lang, bytes] of Object.entries(langData)) {
       totals[lang] = (totals[lang] ?? 0) + bytes;
     }
   }
-
-  process.stdout.write('\n');
 
   const totalBytes = Object.values(totals).reduce((s, b) => s + b, 0);
   if (totalBytes === 0) throw new Error('No language data found. Check your token has "repo" scope.');
